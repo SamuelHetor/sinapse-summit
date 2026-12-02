@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinapse Summit 2027</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <h1>Sinapse Summit 2027</h1>
+      <p class="slogan">Onde pessoas e máquinas aprendem juntas.</p>
+      <p>Um dia de palestras e oficinas sobre inteligência artificial.</p>
+      <div class="vidro dados">
+        <p><strong>Data:</strong> 20 de março de 2027</p>
+        <p><strong>Local:</strong> Centro de Convenções, Belo Horizonte – MG</p>
+      </div>
+      <a href="#cadastro" class="btn">Quero me cadastrar</a>
+    </div>
+    <img src="images/hero-rede.svg" alt="Rede neural estilizada">
+  </header>
+
+  <main>
+    <section>
+      <h2>Sobre o evento</h2>
+      <img src="images/sobre-chip.svg" alt="Chip com as letras IA" class="imagem">
+      <div class="grade">
+        <article class="vidro"><h3>Objetivo</h3><p>Mostrar como usar IA em projetos reais.</p></article>
+        <article class="vidro"><h3>Público-alvo</h3><p>Estudantes, desenvolvedores e curiosos de tecnologia.</p></article>
+        <article class="vidro"><h3>Atrativos</h3><p>Palestras, oficinas práticas e demonstrações.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Programação</h2>
+      <div class="grade">
+        <article class="vidro"><h3>09h – Abertura</h3><p>Boas-vindas e apresentação do dia.</p></article>
+        <article class="vidro"><h3>10h – Palestra: IA no dia a dia</h3><p>Como a IA já muda o trabalho e o estudo.</p></article>
+        <article class="vidro"><h3>14h – Oficina: seu primeiro chatbot</h3><p>Construa um assistente simples com JavaScript.</p></article>
+      </div>
+    </section>
+
+    <section id="cadastro">
+      <form id="form" class="vidro" novalidate>
+        <h2>Receba as novidades</h2>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Seu nome">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="voce@exemplo.com">
+        <button type="submit" class="btn">Cadastrar</button>
+        <p id="mensagem" role="status"></p>
+        <small>Simulação: os dados ficam só neste navegador.</small>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Chip de inteligência artificial">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#3ee0c4"/></linearGradient></defs>
+<rect width="600" height="420" rx="28" fill="#141a52"/>
+<g stroke="#3ee0c4" stroke-width="4" stroke-linecap="round" opacity=".8">
+<path d="M170 120H70M170 170H40M170 220H70M170 270H40M430 120h100M430 170h130M430 220h100M430 270h130M240 120V40M300 120V30M360 120V40M240 300v80M300 300v90M360 300v80"/></g>
+<rect x="170" y="120" width="260" height="180" rx="22" fill="url(#a)"/>
+<rect x="195" y="145" width="210" height="130" rx="14" fill="#0d1033" opacity=".85"/>
+<text x="300" y="228" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" fill="#eef1ff" text-anchor="middle">IA</text>
+<g fill="#ff5c8a"><circle cx="70" cy="120" r="8"/><circle cx="40" cy="270" r="8"/><circle cx="530" cy="120" r="8"/><circle cx="560" cy="220" r="8"/><circle cx="300" cy="30" r="8"/><circle cx="300" cy="390" r="8"/></g>
+</svg>

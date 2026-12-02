@@ -1,0 +1,57 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #eef1ff;
+  line-height: 1.6;
+  background: #0d1033;
+  background-image:
+    radial-gradient(circle at 10% 10%, #7c5cff 0, transparent 35%),
+    radial-gradient(circle at 90% 50%, #ff5c8a 0, transparent 30%),
+    radial-gradient(circle at 30% 95%, #3ee0c4 0, transparent 30%);
+  background-attachment: fixed;
+}
+
+img { max-width: 100%; height: auto; }
+header, section { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+h1 { font-size: clamp(2.2rem, 7vw, 4rem); }
+h2 { margin-bottom: 20px; }
+.slogan { color: #3ee0c4; font-size: 1.3rem; margin: 10px 0; }
+
+/* Efeito Glassmorphism */
+.vidro {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  padding: 20px;
+}
+
+.hero { display: flex; align-items: center; gap: 30px; }
+.hero > * { flex: 1; }
+.dados { margin: 20px 0; }
+.imagem { display: block; margin: 0 auto 20px; max-width: 360px; border-radius: 18px; }
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+
+.btn {
+  display: inline-block; padding: 12px 26px; border: 0; border-radius: 999px;
+  background: linear-gradient(120deg, #3ee0c4, #ff5c8a);
+  color: #0d1033; font-size: 1rem; font-weight: bold; cursor: pointer; text-decoration: none;
+}
+.btn:hover { opacity: 0.9; }
+
+form { display: grid; gap: 10px; max-width: 500px; margin: 0 auto; }
+input {
+  padding: 12px; border-radius: 10px; font-size: 1rem; color: #eef1ff;
+  background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.3);
+}
+input:focus-visible, .btn:focus-visible { outline: 3px solid #3ee0c4; }
+#mensagem { min-height: 1.5em; font-weight: bold; }
+#mensagem.ok { color: #3ee0c4; }
+#mensagem.erro { color: #ff8fae; }
+
+@media (max-width: 700px) {
+  .hero { flex-direction: column-reverse; }
+}
